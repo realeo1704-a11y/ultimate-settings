@@ -1,0 +1,3 @@
+-keep class dev.rikka.shizuku.** { *; }
+-keep class moe.shizuku.** { *; }
+-keep class com.ultimate.system.shizuku.IShizukuShellService { *; }
