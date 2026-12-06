@@ -737,7 +737,7 @@ object SettingCatalog {
             keywords = listOf("saver", "low power", "battery")
         ),
         s(
-            "charging_vibration_enabled", "charging_vibration_enabled", SettingNamespace.SYSTEM,
+            "charging_vibration_system", "charging_vibration_enabled", SettingNamespace.SYSTEM,
             "Vibrate when charger connects", "Haptic confirmation when a charger is connected, on firmware that supports it.",
             SettingCategory.BATTERY, SettingValueType.BOOLEAN,
             access = AccessMethod.WRITE_SETTINGS, choices = yesNo, minSdk = 29,
@@ -761,7 +761,7 @@ object SettingCatalog {
             readOnlyReason = "Changing proxy policy can break connectivity and is restricted to device policy.",
             keywords = listOf("proxy", "http", "network", "admin")
         )
-    ).distinctBy { it.id }
+    )
 
     private val byId = entries.associateBy { it.id }
 
